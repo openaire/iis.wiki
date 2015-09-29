@@ -21,3 +21,17 @@ The commit messages should have a form of, e.g. `Closes #1234: Add new search me
 * Should be no longer than 70 characters (this is the length of the message that is shown by default by GitHub, Vim also warns you if you want to make the line longer).
 
 Apart from that, you can place more detailed comments related to the commit in **consecutive lines of the description**.
+
+# 3 Using GitHub Issues and Redmine
+
+We use two issue trackers: GitHub Issues and Redmine.
+
+* GitHub Issues stores issues related directly to introducing some changes in the code.
+* Redmine stores issues where new potential changes are discussed and specified. Redmine issues are usually less specific than those on GitHub. As a result, one Redmine issue might be a parent of couple GitHub issues.
+
+In order to somehow marry these two separate issue tracking systems we do what follows.
+
+* Each pull request is related to some GitHub issue. It usually closes a given GitHub issue.
+* If the commit or GitHub issue is related to some Redmine issue, this should be stated explicitly by referring to Redmine issue using notation `redmine:1234`, where `1234` is the number of the ticket from Redmine.
+  * In case of a commit, this reference should be placed in one of the lines below the first line of the description of the commit.
+  * In case of a GitHub issue, this reference should be placed in the description of the issue (but not in the title).
