@@ -1,6 +1,6 @@
 # 1 Adding new code to the repository
 
-We use the workflow of adding new code to the repository described in [The Code Review process section of SAOS project's wiki](https://github.com/CeON/saos/wiki/Code%20review#the-code-review-process). It's main characteristics are that:
+We use the workflow of adding new code to the repository described in [The Code Review process section of ICM wiki](https://wiki.yadda.icm.edu.pl/yadda/Public:Code_Review). It's main characteristics are that:
 
 * a new feature branch is created for developing new functionalities,
 * after the feature branch is completed, its code is being reviewed and merged with `master` branch and the feature branch is deleted
