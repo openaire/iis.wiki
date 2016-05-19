@@ -20,7 +20,7 @@ Inform which functionality of the application will be/ has been affected by the 
 * env - application environment, not an actual part of the application (CI, code quality systems, deployment scripts etc.)
 
 ## Rejection reason
-The rejection reason labels say that the task has been rejected and why. The labels of this kind are prefixed with 'r'.
+The rejection reason labels say that the task has been rejected and why. The labels of this kind are prefixed with 'rejection reason'.
 * duplicate - the task is a duplicate of some other task
 * invalid - the task is invalid, i.e. it provides incorrect information or it does not make any sense in case of the saos system
 * wontfix - the task will not be accomplished because the system works as expected or the reported issue does not matter or there are too many resources needed to accomplish it.
