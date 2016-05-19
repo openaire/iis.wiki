@@ -5,7 +5,7 @@
 1. Rejection reason
 
 ## Activity labels
-Give information on what type of work will be/ has been involved in completing the given task. The activity label titles are prefixed with 'a'. 
+Give information on what type of work will be/ has been involved in completing the given task. The activity label titles are prefixed with 'activity'. 
 * bug - correct the reported bug
 * concept - invent a solution of the given problem without actual implementing it
 * explore - find more information on the given technology or solution
@@ -15,13 +15,9 @@ Give information on what type of work will be/ has been involved in completing t
 * wiki - describe the specified concept/ problem/ solution etc. on wiki pages
 
 ## Functionality labels
-Inform which functionality of the application will be/ has been affected by the task. The label titles are prefixed with 'f'.
+Inform which functionality of the application will be/ has been affected by the task. The label titles are prefixed with 'functionality'.
 * core - the basis of the application architecture or code that is commonly used by various parts of the system. For example: spring configuration, persistence layer repository services or some of webapp tags, javascripts.
 * env - application environment, not an actual part of the application (CI, code quality systems, deployment scripts etc.)
-* gui - parts of the system that are directly related to web user experience and that are not part of greater functionality, e.g. screen showing judgment details (but not search screen which is one of the parts of the search functionality).
-* import - the data import functionality
-* restful-api - the restful api of the system
-* search - the search functionaly based on solr (judgment search, court search etc.)
 
 ## Rejection reason
 The rejection reason labels say that the task has been rejected and why. The labels of this kind are prefixed with 'r'.
