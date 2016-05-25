@@ -6,18 +6,20 @@
 
 ## Activity labels
 Give information on what type of work will be/ has been involved in completing the given task. The activity label titles are prefixed with 'activity'. 
-* bug - correct the reported bug
+* bug - correct a bug (one that does not allow some functionality to work)
+* tiny bug - correct a tiny bug (one that is a kind of inconvenience but does not make the system work improperly)
+* fatal bug - correct a fatal bug (one that does not allow the system to work at all)
 * concept - invent a solution of the given problem without actual implementing it
 * explore - find more information on the given technology or solution
-* impl - write new code that adds or changes some functionality; in case of the 'env' functionality (see below) it can mean configuring some new functions, writing scripts etc.
+* impl - write new code that adds or changes some functionality; in case of the 'environment' functionality (see below) it can mean configuring some new functions, writing scripts etc.
 * question - anwser the asked question
 * refactor - change the code but only in respect to its quality, not meaning or functionality
-* wiki - describe the specified concept/ problem/ solution etc. on wiki pages
+* document - prepare documentation of the specified concept/ problem/ solution etc.
 
 ## Functionality labels
 Inform which functionality of the application will be/ has been affected by the task. The label titles are prefixed with 'functionality'.
 * core - the basis of the application architecture or code that is commonly used by various parts of the system. For example: spring configuration, persistence layer repository services or some of webapp tags, javascripts.
-* env - application environment, not an actual part of the application (CI, code quality systems, deployment scripts etc.)
+* environment - application environment, not an actual part of the application (CI, code quality systems, deployment scripts etc.)
 
 ## Rejection reason
 The rejection reason labels say that the task has been rejected and why. The labels of this kind are prefixed with 'rejection reason'.
