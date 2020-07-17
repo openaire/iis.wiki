@@ -1,7 +1,7 @@
 ## Overview
 GitHub and Jenkins integration allows build status to be attached to a commit and viewed at GitHub. Jenkins build can be triggered by a push to existing branch, creation of new branch or new pull request. 
 
-Note: this description is valid as of Jenkins version `Jenkins ver. 2.107.2` and should be revised at Jenkins update. 
+NOTE: this description is valid as of Jenkins version `Jenkins ver. 2.107.2` and should be revised at Jenkins update. 
 
 ### GitHub
 1. Create a new worker user at GitHub. This user will be used by Jenkins for checking out repositories and pushing commit's build status to GitHub.
