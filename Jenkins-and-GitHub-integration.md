@@ -12,5 +12,5 @@ NOTE: this description is valid as of Jenkins version `Jenkins ver. 2.107.2` and
 ### Jenkins
 1. Create a credential entry of type/kind: `Username with password` with GitHub's worker user as username and worker user's Personal Access Token as the password. The credentials should be scoped at a level accessible for project's build configuration i.e. system or project. The type/kind of credentials is forced by `GitHub Branch Source Plugin` for Jenkins which supports only this type/kind of credentials.
 1. Create new Jenkins build configuration using `Multibranch Pipeline` template. Select `GitHub` as the branch sources and use the credentials for the worker user. This also allows to bypass GitHub's rate limit of 60 requests per hour, increasing this number to 5000 requests. 
-1. In Build Configuration select `by Jenkinsfile` and set the path to Jenkinsfile within the repository to: `jenkins/test/Jenkinsfile`.
+1. In Build Configuration select `by Jenkinsfile` and set the path to Jenkinsfile within the repository: `jenkins/test/Jenkinsfile`.
 1. Optionally configure other properties of the job, for example build triggers.
