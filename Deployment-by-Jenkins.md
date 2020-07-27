@@ -18,7 +18,7 @@ To deploy IIS we should have an active user account on the cluster gateway machi
 1. Create credentials entry for the user. The type of the entry should be `SSH Username with private key`. The credentials should be scoped at a level accessible for project's build configuration i.e. system or project. 
 1. Setup passwordless login to cluster gateway machine using SSH public key.
 
-## Jenking job setup
+## Jenkins job setup
 Jenkins job configuration is based on deployment `Jenkinsfile` which is responsible for building, unit testing and deploying IIS to HDFS deployment location.
 
 1. Create new Jenkins build configuration using `Pipeline` template. In `General` settings select `This project is parameterized` and add a string parameter that will point to the repo branch that will be used to checkout the code to be deployed to HDFS. Set `master` as the default value.
