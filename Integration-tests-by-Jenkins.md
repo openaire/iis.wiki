@@ -3,6 +3,14 @@ IIS integration tests are run nightly on `iis-ci-test` cluster using `master` br
 
 NOTE: this description is valid as of Jenkins version `Jenkins ver. 2.107.2` and should be revised at Jenkins update. 
 
+## Build configuration for IIS
+To build IIS we should have a managed file with configuration of Jenkins tools for maven and JDK.
+
+1. Create a managed file of type `Custom file`.
+1. Populate the file with the following properties: 
+  * `MAVEN_VERSION="<maven tool version>"` - the name of maven tool as configured in Jenkins
+  * `JDK_VERSION="<jdk tool version>"` - the name of JDK tool as configured in Jenkins  
+
 ### Jenkins credentials setup
 To run integration tests we should have an active user account on the test cluster gateway machine. User should be configured to login without providing the password, that is using SSH public key passwordless login. We should also be able to access user's private key.
 
