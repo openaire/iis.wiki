@@ -22,5 +22,5 @@ To build IIS we should have a managed file with configuration of Jenkins tools f
 
 ## Jenkins job setup
 1. Create new Jenkins build configuration using `Multibranch Pipeline` template. Select `GitHub` as the branch sources and use the credentials for the worker user. This also allows to bypass GitHub's rate limit of 60 requests per hour, increasing this number to 5000 requests. 
-1. In Build Configuration select `by Jenkinsfile` and set the path to Jenkinsfile within the repository: `jenkins/test/Jenkinsfile`.
+1. In Build Configuration select `by Jenkinsfile` and set the path to Jenkinsfile within the repository: `Jenkinsfile`.
 1. Optionally configure other properties of the job, for example build triggers.
